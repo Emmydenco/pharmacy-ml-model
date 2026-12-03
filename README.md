@@ -46,7 +46,7 @@ The focus is on fundamentals rather than a high score: preparing features, split
 
 ## 🗂️ Dataset
 
-`drug200.csv` contains **200 patient records**. The file is **synthetic**: it was generated with fixed rules and a fixed random seed (42), so it does not represent real prescribing data.
+`drug200.csv` contains **200 patient records**. The file is **synthetic**: The dataset is drug200.csv from Kaggle. Its drug labels follow simple rules based on the input columns, which suggests it is synthetic teaching data, so it does not represent real prescribing data.
 
 | Column | Type | Description |
 | --- | --- | --- |
